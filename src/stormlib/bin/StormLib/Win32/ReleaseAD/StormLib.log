@@ -1,20 +1,20 @@
 ﻿  adpcm.cpp
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(37,5): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(37,29): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(37,53): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(37,77): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(38,5): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(38,29): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(38,53): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(38,77): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(39,5): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(39,29): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(39,53): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(39,77): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(40,5): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(40,29): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(40,53): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
-C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(40,77): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(37,5): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(37,29): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(37,53): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(37,77): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(38,5): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(38,29): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(38,53): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(38,77): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(39,5): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(39,29): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(39,53): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(39,77): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(40,5): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(40,29): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(40,53): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
+C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\stormlib\src\adpcm\adpcm.cpp(40,77): warning C4838: conversion from 'unsigned int' to 'long' requires a narrowing conversion
   huff.cpp
   SBaseDumpData.cpp
   SBaseFileTable.cpp
@@ -247,9 +247,9 @@ C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\stormlib\src\
   SFileOpenFileEx.cpp
   SFileReadFile.cpp
   SFileVerify.cpp
-C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1556,5): warning MSB8012: TargetPath(C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\lib\Windows\32bit\StormLib.lib) does not match the Library's OutputFile property value (C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\lib\Windows\32bit\StormLibRAD.lib). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1556,5): warning MSB8012: TargetPath(C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\lib\Windows\32bit\StormLib.lib) does not match the Library's OutputFile property value (C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\lib\Windows\32bit\StormLibRAD.lib). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
 C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1558,5): warning MSB8012: TargetName(StormLib) does not match the Library's OutputFile property value (StormLibRAD). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
-  StormLib.vcxproj -> C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\lib\Windows\32bit\StormLib.lib
+  StormLib.vcxproj -> C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\lib\Windows\32bit\StormLib.lib
   Det går inte att hitta sökvägen.
           0 file(s) copied.
   Det går inte att hitta sökvägen.

@@ -2,7 +2,7 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>C:\Users\jonas\OneDrive\Documents\Code2\Wow\tools\wowmapviewer\src\Release32\Clean\wowmapview.exe</FullPath>
+      <FullPath>C:\Users\jonas\OneDrive\Documents\dev\wow\wowmapviewer\src\Release32\Clean\wowmapview.exe</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />
